@@ -7,3 +7,13 @@ Documentar procedimientos y requisitos básicos para distintos trámites.
 
 Autor
 Patricia Loza
+
+Herramientas utilizadas
+
+- Git
+- GitHub
+- Visual Studio Code
+- Bloc de notas
+
+
+Patricia Loza
